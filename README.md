@@ -1,0 +1,2 @@
+# SmartShop-Role-Based-Inventory-Billing-Management-System-
+SmartShop is a desktop-based inventory and billing management system developed using Python and Tkinter. The application simulates a real-world supermarket billing system with role-based access control for shopkeepers and customers.  The system enables shopkeepers to manage product inventory, update stock levels, and monitor product availability.
